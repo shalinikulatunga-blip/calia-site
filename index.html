@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CALIA</title>
+  <meta name="description" content="The CALIA Sling: a sleek, waterproof, scratch-resistant sling bag with room for your phone, keys and wallet. From the gym floor to the city." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="CALIA — The waterproof sling" />
+  <meta property="og:description" content="A sleek, waterproof, scratch-resistant sling bag. From the gym floor to the city." />
+  <meta property="og:image" content="assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='20' fill='%23fff' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E" />
+  <!-- Google Analytics 4: replace G-XXXXXXXXXX with your Measurement ID -->
+  <script>
+    window.GA_ID = 'G-XXXXXXXXXX';
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    if (!/X{6}/.test(GA_ID)) {
+      const g = document.createElement('script');
+      g.async = true;
+      g.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+      document.head.appendChild(g);
+      gtag('js', new Date());
+      gtag('config', GA_ID);
+    }
+  </script>
+  <meta name="claude:search" content="Single-product landing page for CALIA, a black waterproof sling bag. A full-bleed hero, a staggered feature statement, a product section with photo gallery and a low-stock sign-up pop-up, a brand story, an FAQ and a black footer. Works like a minimal e-commerce product page." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono&family=Inter:ital,wght@0,300;0,500;0,600;1,400;1,700&family=Playfair:ital,opsz,wght@1,5..1200,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__bg" aria-hidden="true">
+      <video class="hero__video hero__video--blur" src="assets/hero.mp4" poster="assets/hero-poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+      <video class="hero__video hero__video--main" src="assets/hero.mp4" poster="assets/hero-poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+    </div>
+    <div class="hero__blur" aria-hidden="true"></div>
+
+    <nav class="nav" aria-label="Main">
+      <a class="nav__logo" href="#">CALIA</a>
+      <div class="nav__actions">
+        <a class="btn nav__cta" href="#shop">Shop</a>
+        <button type="button" class="nav__cart" id="cart-open" aria-haspopup="dialog" aria-label="Open cart, 0 items">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 7h12l-1 13H7L6 7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M9 7V6a3 3 0 0 1 6 0v1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <span class="nav__cart-count" id="cart-count" hidden>0</span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="hero__content">
+      <div class="hero__title">
+        <h1 class="hero__name">CALIA</h1>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" aria-label="Product features">
+      <div class="intro__head">
+        <p class="label intro__years">[ 27 × 13 × 8 cm ]</p>
+        <hr class="intro__rule" />
+      </div>
+
+      <h2 class="intro__text">
+        <span class="intro__line intro__line--1">
+          <span>A waterproof sling</span>
+          <span class="label intro__num">001</span>
+        </span>
+        <span class="intro__line intro__line--2">Large capacity</span>
+        <span class="intro__line intro__line--right">Scratch resistant</span>
+        <span class="intro__line intro__line--last">
+          <span>Stylish <em class="amp">&amp;</em> sleek.</span>
+          <span class="label intro__tag">[ from the gym floor to the city ]</span>
+        </span>
+      </h2>
+    </section>
+
+    <section class="product" id="shop" aria-label="Shop">
+      <p class="label product__label">[ Shop ]</p>
+
+      <div class="product__body">
+        <div class="product__panel">
+          <h3 class="product__name">The CALIA Sling</h3>
+          <p class="product__desc">
+            A sleek, waterproof sling in black polyester. There's room for your phone, keys, wallet and more, behind a smooth zip closure. It's scratch resistant and unisex, and made to go everywhere, from the gym floor to the city.
+          </p>
+          <p class="label product__specs">27 × 13 × 8 cm · Black · Unisex</p>
+          <div class="product__buy">
+            <span class="product__price">$45.00</span>
+            <button type="button" class="btn" id="add-to-cart" data-name="The CALIA Sling" data-price="45" data-img="assets/product-front.jpg">Add to cart</button>
+          </div>
+          <p class="product__ship"><a href="#shipping">Shipping</a> · <a href="#returns">Returns</a></p>
+        </div>
+
+        <figure class="product__media">
+          <span class="label">002</span>
+          <div class="gallery">
+            <img class="gallery__main" id="gallery-main" src="assets/product-front.jpg" alt="The CALIA Sling worn across the chest on a city street" />
+            <div class="gallery__thumbs" role="list" aria-label="More photos">
+              <button type="button" class="gallery__thumb is-active" data-src="assets/product-front.jpg" data-alt="The CALIA Sling worn across the chest on a city street" aria-label="Front view"><img src="assets/product-front.jpg" alt="" loading="lazy" /></button>
+              <button type="button" class="gallery__thumb" data-src="assets/g-zip.jpg" data-alt="Someone unzipping the CALIA Sling worn across a cream sweater" aria-label="Zip detail"><img src="assets/g-zip.jpg" alt="" loading="lazy" /></button>
+              <button type="button" class="gallery__thumb" data-src="assets/g-inside.jpg" data-alt="The CALIA Sling unzipped, packed with a phone, wallet, sunglasses and keys" aria-label="What fits inside"><img src="assets/g-inside.jpg" alt="" loading="lazy" /></button>
+              <button type="button" class="gallery__thumb" data-src="assets/g-water.jpg" data-alt="Water droplets beading on the CALIA Sling's waterproof shell" aria-label="Waterproof shell"><img src="assets/g-water.jpg" alt="" loading="lazy" /></button>
+              <button type="button" class="gallery__thumb" data-src="assets/g-coast.jpg" data-alt="The CALIA Sling worn on a coastal boardwalk" aria-label="On the coast"><img src="assets/g-coast.jpg" alt="" loading="lazy" /></button>
+              <button type="button" class="gallery__thumb" data-src="assets/g-flatlay2.jpg" data-alt="The CALIA Sling with earbuds, sunglasses, a card wallet and iced coffee" aria-label="Flat lay"><img src="assets/g-flatlay2.jpg" alt="" loading="lazy" /></button>
+              <button type="button" class="gallery__thumb" data-src="assets/g-lane.jpg" data-alt="The CALIA Sling worn with a coffee in a city laneway" aria-label="In the city"><img src="assets/g-lane.jpg" alt="" loading="lazy" /></button>
+              <button type="button" class="gallery__thumb" data-src="assets/g-walk.jpg" data-alt="Someone walking down a city street wearing the CALIA Sling across their back" aria-label="Back view"><img src="assets/g-walk.jpg" alt="" loading="lazy" /></button>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="story" id="story" aria-label="Why CALIA">
+      <img class="story__img" src="assets/product-back.jpg" alt="Someone walking down a city street wearing the CALIA Sling across their back" />
+      <div class="story__text">
+        <p class="label story__label">[ Why CALIA ]</p>
+        <div class="story__body">
+          <p class="story__copy">Carry less. Move more.</p>
+          <p class="story__sub">Most bags make you choose between practical and good-looking. CALIA doesn't. It's one sleek, waterproof sling with room for your phone, keys and wallet, made from scratch-resistant polyester that shrugs off rain, sweat and everyday knocks. Wear it across your chest on a run or over your shoulder in the city, and forget it's there.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="social" aria-label="CALIA on Instagram">
+      <div class="social__head">
+        <p class="label">[ #CALIA ]</p>
+        <h2 class="social__title">Out in the wild</h2>
+        <a class="btn btn--outline" href="https://www.instagram.com/wearcaliahq/" target="_blank" rel="noopener">Follow @wearcaliahq</a>
+      </div>
+      <div class="social__grid">
+        <img src="assets/s-street.jpg" alt="The CALIA Sling worn with a green jacket on a city street" loading="lazy" />
+        <img src="assets/s-walk.jpg" alt="The CALIA Sling worn walking past concrete buildings" loading="lazy" />
+        <img src="assets/s-wall.jpg" alt="The CALIA Sling worn leaning against a concrete wall" loading="lazy" />
+        <img src="assets/s-blazer.jpg" alt="The CALIA Sling worn with a blazer on a city street" loading="lazy" />
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-label="Frequently asked questions">
+      <p class="label">[ FAQ ]</p>
+      <div class="faq__head">
+        <span class="faq__count">[5]</span>
+        <h2 class="faq__title">Questions</h2>
+      </div>
+      <div class="faq__list">
+        <article class="faq__item">
+          <p class="label">[ 1 ]</p>
+          <div class="faq__row">
+            <h3>What fits inside?</h3>
+            <div class="faq__side">
+              <p>The CALIA Sling measures 27 × 13 × 8 cm. It fits a large phone, keys, wallet, sunglasses and earbuds, with room to spare for a snack or a small power bank.</p>
+              <img src="assets/g-inside.jpg" alt="The CALIA Sling unzipped and packed with a phone, wallet, sunglasses and keys" loading="lazy" />
+            </div>
+          </div>
+        </article>
+        <article class="faq__item">
+          <p class="label">[ 2 ]</p>
+          <div class="faq__row">
+            <h3>Is it waterproof?</h3>
+            <div class="faq__side">
+              <p>The shell is waterproof polyester, so rain and sweat stay out. The zip is not fully sealed, so don't submerge it.</p>
+              <img src="assets/f-rain.jpg" alt="Rain droplets beading on the CALIA Sling" loading="lazy" />
+            </div>
+          </div>
+        </article>
+        <article class="faq__item">
+          <p class="label">[ 3 ]</p>
+          <div class="faq__row">
+            <h3>Materials &amp; care</h3>
+            <div class="faq__side">
+              <p>Scratch-resistant polyester with a smooth zip closure. Wipe clean with a damp cloth and let it air dry. Don't machine wash or tumble dry.</p>
+              <img src="assets/g-zip.jpg" alt="Close-up of the CALIA Sling zip being opened" loading="lazy" />
+            </div>
+          </div>
+        </article>
+        <article class="faq__item" id="shipping">
+          <p class="label">[ 4 ]</p>
+          <div class="faq__row">
+            <h3>Shipping</h3>
+            <p>We ship Australia-wide. Orders arrive in 2–7 business days. Shipping cost depends on your area and is calculated at checkout.</p>
+          </div>
+        </article>
+        <article class="faq__item" id="returns">
+          <p class="label">[ 5 ]</p>
+          <div class="faq__row">
+            <h3>Returns</h3>
+            <p>Not right? Return it unused within 30 days for a full refund. This doesn't affect your rights under Australian Consumer Law.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__ask">
+        <p class="footer__q"><em>Got a</em> <strong>question</strong><em>?</em></p>
+        <a class="btn btn--ghost" href="mailto:wearcaliahq@gmail.com">Email us</a>
+        <p class="footer__email">wearcaliahq@gmail.com</p>
+      </div>
+      <ul class="footer__links footer__links--mid">
+        <li><a href="https://www.instagram.com/wearcaliahq/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+      <ul class="footer__links footer__links--end">
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <hr class="footer__rule" />
+    <div class="footer__bottom">
+      <div class="footer__brand">
+        <span class="footer__word">CALIA</span>
+      </div>
+      <nav class="footer__legal" aria-label="Legal">
+        <a href="#shipping">Shipping &amp; returns</a>
+        <a href="privacy.html">Privacy policy</a>
+      </nav>
+    </div>
+  </footer>
+
+
+  <dialog class="notify" id="notify" aria-labelledby="notify-title">
+    <form class="notify__form" id="notify-form" novalidate>
+      <button type="button" class="cart__close notify__close" id="notify-close" aria-label="Close">×</button>
+      <p class="label">[ Low in stock ]</p>
+      <h3 class="notify__title" id="notify-title">Almost gone</h3>
+      <p class="notify__intro">Due to high demand, the CALIA Sling is currently low in stock. Leave your name and email and we'll notify you as soon as it's back.</p>
+
+      <label class="notify__field">
+        <span>Name</span>
+        <input type="text" id="notify-name" name="name" autocomplete="name" required autofocus />
+      </label>
+      <label class="notify__field">
+        <span>Email</span>
+        <input type="email" id="notify-email" name="email" autocomplete="email" required />
+      </label>
+
+      <p class="notify__error" id="notify-error" role="alert" hidden></p>
+      <p class="notify__fine">We'll only use your details to tell you when the CALIA Sling is back. See our <a href="privacy.html" target="_blank">privacy policy</a>.</p>
+      <button type="submit" class="btn notify__submit">Notify me</button>
+    </form>
+
+    <div class="notify__done" id="notify-done" hidden>
+      <p class="label">[ You're on the list ]</p>
+      <h3 class="notify__title">Thank you!</h3>
+      <p class="notify__intro">We'll email you as soon as the CALIA Sling is back in stock.</p>
+      <button type="button" class="btn" id="notify-done-close">Close</button>
+    </div>
+  </dialog>
+
+  <dialog class="cart" id="cart" aria-labelledby="cart-title">
+    <div class="cart__head">
+      <h3 class="cart__title" id="cart-title">Your cart</h3>
+      <button type="button" class="cart__close" id="cart-close" aria-label="Close cart">×</button>
+    </div>
+
+    <div class="cart__empty" id="cart-empty">
+      <p class="label">[ Empty ]</p>
+      <p class="cart__note">Your cart is empty.</p>
+      <a class="btn btn--outline" href="#shop" id="cart-shop">Shop the CALIA Sling</a>
+    </div>
+
+    <ul class="cart__items" id="cart-items"></ul>
+
+    <div class="cart__foot">
+      <div class="cart__row"><span>Subtotal</span><span id="cart-subtotal">$0.00</span></div>
+      <p class="cart__note">Shipping and taxes calculated at checkout.</p>
+      <button type="button" class="btn cart__checkout" id="cart-checkout" disabled>Checkout</button>
+    </div>
+  </dialog>
+
+
+  <script>
+    {
+      const main = document.getElementById('gallery-main');
+      const thumbs = document.querySelectorAll('.gallery__thumb');
+      thumbs.forEach(t => t.addEventListener('click', () => {
+        main.src = t.dataset.src;
+        main.alt = t.dataset.alt;
+        thumbs.forEach(x => x.classList.toggle('is-active', x === t));
+      }));
+    }
+    {
+      const dlg = document.getElementById('cart');
+      const list = document.getElementById('cart-items');
+      const empty = document.getElementById('cart-empty');
+      const count = document.getElementById('cart-count');
+      const opener = document.getElementById('cart-open');
+      const subtotal = document.getElementById('cart-subtotal');
+      const checkout = document.getElementById('cart-checkout');
+      const money = n => '$' + n.toFixed(2);
+      const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      const cart = [];   // { name, price, img, qty }
+
+      const render = () => {
+        const items = cart.reduce((n, i) => n + i.qty, 0);
+        const total = cart.reduce((n, i) => n + i.qty * i.price, 0);
+        list.innerHTML = cart.map((i, k) => `
+          <li class="cart__item">
+            <img src="${esc(i.img)}" alt="" />
+            <div class="cart__info">
+              <p class="cart__name">${esc(i.name)}</p>
+              <p class="label">${money(i.price)}</p>
+              <div class="cart__qty">
+                <button type="button" data-k="${k}" data-d="-1" aria-label="Decrease quantity">−</button>
+                <span>${i.qty}</span>
+                <button type="button" data-k="${k}" data-d="1" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+            <button type="button" class="cart__remove" data-k="${k}" data-d="remove">Remove</button>
+          </li>`).join('');
+        empty.hidden = cart.length > 0;
+        count.hidden = items === 0;
+        count.textContent = items;
+        opener.setAttribute('aria-label', `Open cart, ${items} item${items === 1 ? '' : 's'}`);
+        subtotal.textContent = money(total);
+        checkout.disabled = items === 0;
+      };
+
+      list.addEventListener('click', e => {
+        const b = e.target.closest('button[data-k]');
+        if (!b) return;
+        const i = cart[b.dataset.k];
+        if (b.dataset.d === 'remove') cart.splice(b.dataset.k, 1);
+        else { i.qty += Number(b.dataset.d); if (i.qty < 1) cart.splice(b.dataset.k, 1); }
+        render();
+      });
+
+
+      opener.addEventListener('click', () => dlg.showModal());
+      document.getElementById('cart-close').addEventListener('click', () => dlg.close());
+      document.getElementById('cart-shop').addEventListener('click', () => dlg.close());
+      dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+      checkout.addEventListener('click', () => {
+        // TODO: send the cart to your checkout (e.g. Shopify, Stripe Checkout).
+        console.log('Checkout', cart);
+      });
+      render();
+    }
+    {
+      // Paste your Google Apps Script web app URL here (see google-sheet-setup.md):
+      const SHEET_URL = 'https://script.google.com/macros/s/AKfycbza7qoJmO7_-SQAW47dV1j6Xdj4eakh8_88PcV6uDRoHmVpIIAsU8MLn_jbH9YB2ypciw/exec';
+      const add = document.getElementById('add-to-cart');
+      const dlg = document.getElementById('notify');
+      const form = document.getElementById('notify-form');
+      const done = document.getElementById('notify-done');
+      const err = document.getElementById('notify-error');
+      const submit = form.querySelector('.notify__submit');
+      const close = () => dlg.close();
+      // Logs a row in the sheet: event is "add_to_cart" or "signup".
+      const log = (event, fields = {}) =>
+        fetch(SHEET_URL, {
+          method: 'POST', mode: 'no-cors', keepalive: true,
+          body: new URLSearchParams({ event, product: 'The CALIA Sling', ...fields })
+        });
+
+      add.addEventListener('click', () => {
+        log('add_to_cart').catch(() => {});
+        gtag('event', 'add_to_cart', { currency: 'AUD', value: 45, items: [{ item_name: 'The CALIA Sling' }] });
+        add.classList.add('is-dimmed');
+        err.hidden = true;
+        dlg.showModal();
+      });
+      document.getElementById('notify-close').addEventListener('click', close);
+      document.getElementById('notify-done-close').addEventListener('click', close);
+      dlg.addEventListener('click', e => { if (e.target === dlg) close(); });
+
+      form.addEventListener('submit', e => {
+        e.preventDefault();
+        if (!form.checkValidity()) {
+          err.textContent = 'Please enter your name and a valid email.';
+          err.hidden = false;
+          return;
+        }
+        submit.disabled = true;
+        log('signup', Object.fromEntries(new FormData(form)))
+          .then(() => { gtag('event', 'sign_up', { method: 'restock_popup' }); form.reset(); form.hidden = true; done.hidden = false; })
+          .catch(() => { err.textContent = "Sorry, that didn't go through. Please try again."; err.hidden = false; })
+          .finally(() => { submit.disabled = false; });
+      });
+    }
+    {
+      // Respect reduced-motion: show the still poster instead of playing the hero video.
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.querySelectorAll('.hero__video').forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
+      }
+    }
+  </script>
+</body>
+</html>
