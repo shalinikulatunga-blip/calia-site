@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/ig",
+      "destination": "https://wearcalia.com/?utm_source=instagram&utm_medium=bio&utm_campaign=launch",
+      "permanent": false
+    }
+  ]
+}
