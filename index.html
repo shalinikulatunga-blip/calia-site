@@ -27,7 +27,7 @@
       gtag('config', GA_ID);
     }
   </script>
-  <meta name="claude:search" content="Single-product landing page for CALIA, a black waterproof sling bag. A full-bleed hero, a staggered feature statement, a product section with photo gallery and a low-stock sign-up pop-up, a brand story, an FAQ and a black footer. Works like a minimal e-commerce product page." />
+  <meta name="claude:search" content="Single-product landing page for CALIA, a black waterproof sling bag. A full-bleed hero, a staggered feature statement, a product section with photo gallery and a launch sign-up pop-up, a brand story, an FAQ and a black footer. Works like a minimal e-commerce product page." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono&family=Inter:ital,wght@0,300;0,500;0,600;1,400;1,700&family=Playfair:ital,opsz,wght@1,5..1200,400&display=swap" rel="stylesheet" />
@@ -230,9 +230,9 @@
   <dialog class="notify" id="notify" aria-labelledby="notify-title">
     <form class="notify__form" id="notify-form" novalidate>
       <button type="button" class="cart__close notify__close" id="notify-close" aria-label="Close">×</button>
-      <p class="label">[ Low in stock ]</p>
-      <h3 class="notify__title" id="notify-title">Almost gone</h3>
-      <p class="notify__intro">Due to high demand, the CALIA Sling is currently low in stock. Leave your name and email and we'll notify you as soon as it's back.</p>
+      <p class="label">[ Coming soon ]</p>
+      <h3 class="notify__title" id="notify-title">Launching 4 January</h3>
+      <p class="notify__intro">Join the list to be first. Leave your name and email and we'll let you know the moment the CALIA Sling is available.</p>
 
       <label class="notify__field">
         <span>Name</span>
@@ -244,14 +244,14 @@
       </label>
 
       <p class="notify__error" id="notify-error" role="alert" hidden></p>
-      <p class="notify__fine">We'll only use your details to tell you when the CALIA Sling is back. See our <a href="privacy.html" target="_blank">privacy policy</a>.</p>
-      <button type="submit" class="btn notify__submit">Notify me</button>
+      <p class="notify__fine">We'll only use your details to tell you about the CALIA launch. See our <a href="privacy.html" target="_blank">privacy policy</a>.</p>
+      <button type="submit" class="btn notify__submit">Join the list</button>
     </form>
 
     <div class="notify__done" id="notify-done" hidden>
       <p class="label">[ You're on the list ]</p>
       <h3 class="notify__title">Thank you!</h3>
-      <p class="notify__intro">We'll email you as soon as the CALIA Sling is back in stock.</p>
+      <p class="notify__intro">You're on the list. We'll email you when the CALIA Sling launches on 4 January.</p>
       <button type="button" class="btn" id="notify-done-close">Close</button>
     </div>
   </dialog>
@@ -382,7 +382,7 @@
         }
         submit.disabled = true;
         log('signup', Object.fromEntries(new FormData(form)))
-          .then(() => { gtag('event', 'sign_up', { method: 'restock_popup' }); form.reset(); form.hidden = true; done.hidden = false; })
+          .then(() => { gtag('event', 'sign_up', { method: 'launch_popup' }); form.reset(); form.hidden = true; done.hidden = false; })
           .catch(() => { err.textContent = "Sorry, that didn't go through. Please try again."; err.hidden = false; })
           .finally(() => { submit.disabled = false; });
       });
